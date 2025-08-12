@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luckerys SMP – Přihlášky</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        nav {
+            background: #2a2a2a;
+            text-align: center;
+            padding: 10px;
+        }
+        nav button {
+            background: #4CAF50;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+            color: white;
+            border-radius: 8px;
+        }
+        nav button:hover {
+            background: #45a049;
+        }
+        section {
+            display: none;
+            padding: 20px;
+            max-width: 600px;
+            margin: auto;
+            background: #1f1f1f;
+            border-radius: 10px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+            border-radius: 6px;
+            border: none;
+        }
+        input[type="submit"] {
+            background: #4CAF50;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background: #45a049;
+        }
+    </style>
+    <script>
+        function showForm(role) {
+            document.querySelectorAll('section').forEach(sec => sec.style.display = 'none');
+            document.getElementById(role).style.display = 'block';
+        }
+    </script>
+</head>
+<body>
+    <header>Luckerys SMP – Přihlášky</header>
+    <nav>
+        <button onclick="showForm('builder')">Builder</button>
+        <button onclick="showForm('admin')">Admin</button>
+        <button onclick="showForm('moderator')">Moderátor</button>
+        <button onclick="showForm('redstoner')">Redstoner</button>
+    </nav>
+
+    <!-- FORM BUILDER -->
+    <section id="builder">
+        <h2>Přihláška – Builder</h2>
+        <form>
+            <label>Nick ve hře:</label>
+            <input type="text" required>
+            <label>Věk:</label>
+            <input type="number" required>
+            <label>Proč chceš být Builder?</label>
+            <textarea required></textarea>
+            <label>Ukázka tvojí stavby (odkaz na obrázek):</label>
+            <input type="url" required>
+            <input type="submit" value="Odeslat">
+        </form>
+    </section>
+
+    <!-- FORM ADMIN -->
+    <section id="admin">
+        <h2>Přihláška – Admin</h2>
+        <form>
+            <label>Nick ve hře:</label>
+            <input type="text" required>
+            <label>Věk:</label>
+            <input type="number" required>
+            <label>Proč chceš být Admin?</label>
+            <textarea required></textarea>
+            <label>Zkušenosti s adminováním:</label>
+            <textarea required></textarea>
+            <input type="submit" value="Odeslat">
+        </form>
+    </section>
+
+    <!-- FORM MODERATOR -->
+    <section id="moderator">
+        <h2>Přihláška – Moderátor</h2>
+        <form>
+            <label>Nick ve hře:</label>
+            <input type="text" required>
+            <label>Věk:</label>
+            <input type="number" required>
+            <label>Proč chceš být Moderátor?</label>
+            <textarea required></textarea>
+            <label>Zkušenosti s moderováním:</label>
+            <textarea required></textarea>
+            <input type="submit" value="Odeslat">
+        </form>
+    </section>
+
+    <!-- FORM REDSTONER -->
+    <section id="redstoner">
+        <h2>Přihláška – Redstoner</h2>
+        <form>
+            <label>Nick ve hře:</label>
+            <input type="text" required>
+            <label>Věk:</label>
+            <input type="number" required>
+            <label>Proč chceš být Redstoner?</label>
+            <textarea required></textarea>
+            <label>Ukázka tvého redstone projektu (odkaz na obrázek/video):</label>
+            <input type="url" required>
+            <input type="submit" value="Odeslat">
+        </form>
+    </section>
+</body>
+</html>
